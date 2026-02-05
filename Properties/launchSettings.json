@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "LibraryAPI": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:57335;http://localhost:57336"
+    }
+  }
+}
